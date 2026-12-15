@@ -1,0 +1,6 @@
+lib/
+out/
+*.log
+*.pid
+node_modules/
+test-results/
